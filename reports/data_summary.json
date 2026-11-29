@@ -1,0 +1,99 @@
+{
+  "rows": 253680,
+  "columns": 22,
+  "positive_rows": 35346,
+  "positive_rate": 0.13933301797540207,
+  "missing_values": 0,
+  "exact_duplicate_rows": 24206,
+  "note_on_duplicates": "Rows have no respondent ID. Identical survey profiles are reported, not removed, because they can represent different respondents.",
+  "feature_ranges": {
+    "HighBP": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "HighChol": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "CholCheck": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "BMI": {
+      "min": 12.0,
+      "max": 98.0
+    },
+    "Smoker": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "Stroke": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "HeartDiseaseorAttack": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "PhysActivity": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "Fruits": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "Veggies": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "HvyAlcoholConsump": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "AnyHealthcare": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "NoDocbcCost": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "GenHlth": {
+      "min": 1.0,
+      "max": 5.0
+    },
+    "MentHlth": {
+      "min": 0.0,
+      "max": 30.0
+    },
+    "PhysHlth": {
+      "min": 0.0,
+      "max": 30.0
+    },
+    "DiffWalk": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "Sex": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "Age": {
+      "min": 1.0,
+      "max": 13.0
+    },
+    "Education": {
+      "min": 1.0,
+      "max": 6.0
+    },
+    "Income": {
+      "min": 1.0,
+      "max": 8.0
+    },
+    "Diabetes_binary": {
+      "min": 0.0,
+      "max": 1.0
+    }
+  }
+}

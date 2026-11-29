@@ -1,0 +1,28 @@
+# Python and local tooling
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.DS_Store
+.ipynb_checkpoints/
+
+# Downloaded data and generated model artifacts
+data/raw/*.csv
+data/processed/*
+artifacts/*
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Temporary files
+tmp/
+
+# Local data and documents
+/*.csv
+/*.ipynb
+/*.pdf
+/*.pptx
+/*.xlsx

@@ -1,0 +1,52 @@
+[project]
+name = "screenwise-ml"
+version = "0.1.0"
+description = "Capacity-aware diabetes screening prioritization using BRFSS survey data"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+authors = [{ name = "Do Wai Lung" }]
+dependencies = [
+    "joblib>=1.4,<2",
+    "lightgbm>=4.5,<5",
+    "numpy>=2.0,<3",
+    "pandas>=2.2,<4",
+    "pyyaml>=6.0,<7",
+    "scikit-learn>=1.6,<2",
+]
+
+[project.optional-dependencies]
+training = [
+    "matplotlib>=3.9,<4",
+    "mlflow>=3.0,<4",
+    "seaborn>=0.13,<1",
+    "ucimlrepo>=0.0.7,<1",
+    "xgboost>=3.0,<4",
+]
+
+[project.scripts]
+screenwise-data = "screenwise_ml.data:main"
+screenwise-eda = "screenwise_ml.eda:main"
+screenwise-train = "screenwise_ml.train:main"
+screenwise-predict = "screenwise_ml.predict:main"
+screenwise-monitor = "screenwise_ml.monitor:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3,<10",
+    "ruff>=0.11,<1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+addopts = "-q --strict-markers"
+testpaths = ["tests"]
